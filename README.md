@@ -2,11 +2,26 @@
 
 **通用版 v1.1.0**　默认采用 A4 横向（297 × 210 mm），适用于英文工程咨询建议书的 Word 制版、局部增补和 PDF 审校。规范以中文撰写，适用于支持 Agent Skills 的工具。客户模板及当次要求优先。
 
-[阅读视觉与排版规范](proposal-layout/references/proposal-layout.md) · [查看技能内容](proposal-layout/SKILL.md) · [下载 ZIP](https://github.com/JunfYel/proposal-layout-skill/archive/refs/heads/main.zip)
+[阅读视觉与排版规范](proposal-layout/references/proposal-layout.md) · [查看技能内容](proposal-layout/SKILL.md)
 
-## Codex、Claude Code、Cursor 和 Gemini CLI
+## 推荐安装 · 把链接发给 Agent
 
-**通用方式**　已安装 Node.js、npx 和 Git 的用户，在目标项目目录打开终端，执行下面的命令。按提示选择所用工具和安装范围。
+将下面两行一起复制到所用工具的对话框，按提示确认安装。
+
+```text
+请从下面的 GitHub 链接安装 proposal-layout 技能，保留配套规范。安装后请从已安装的规范中查出默认页边距和双栏栏距。若不能直接安装，请说明原因并给出适合当前工具的导入步骤。
+https://github.com/JunfYel/proposal-layout-skill/tree/main/proposal-layout
+```
+
+安装后，在技能列表中确认已显示 `proposal-layout`。新开对话，附上文件并输入「请使用 proposal-layout 审校这份英文建议书」。
+
+直接安装取决于客户端能否访问 GitHub、写入技能目录并启用技能。WorkBuddy 内置的对话安装仅覆盖技能市场，豆包工作的入口也可能因版本而异。若 Agent 无法直接安装，可按下方说明上传技能包或使用终端。
+
+## 备选安装方式与调用
+
+### Codex、Claude Code、Cursor 和 Gemini CLI
+
+**终端安装**　已安装 Node.js、npx 和 Git 的用户，在目标项目目录打开终端，执行下面的命令。按提示选择所用工具和安装范围。
 
 ```sh
 npx skills add JunfYel/proposal-layout-skill --skill proposal-layout
@@ -33,11 +48,11 @@ $skill-installer install https://github.com/JunfYel/proposal-layout-skill/tree/m
 gemini skills install https://github.com/JunfYel/proposal-layout-skill.git --path proposal-layout
 ```
 
-**手动安装与更新**　下载并解压 ZIP，复制直接包含 `SKILL.md` 和 `references` 的内层 `proposal-layout` 文件夹。Codex、Cursor 和 Gemini CLI 可放在项目根目录下的 `.agents/skills/`，Claude Code 放在 `.claude/skills/`。其他兼容工具按各自的技能目录说明放置。个人安装可使用主目录下的对应位置。更新前保留自定义修改，避免同名副本。安装后新开会话，若未显示可重启工具。
+**手动安装与更新**　[下载仓库 ZIP](https://github.com/JunfYel/proposal-layout-skill/archive/refs/heads/main.zip) 并解压，复制直接包含 `SKILL.md` 和 `references` 的内层 `proposal-layout` 文件夹。Codex、Cursor 和 Gemini CLI 可放在项目根目录下的 `.agents/skills/`，Claude Code 放在 `.claude/skills/`。其他兼容工具按各自的技能目录说明放置。个人安装可使用主目录下的对应位置。更新前保留自定义修改，避免同名副本。安装后新开会话，若未显示可重启工具。
 
-## WorkBuddy 和豆包工作
+### WorkBuddy 和豆包工作
 
-这两款桌面工具可直接上传技能包，无需终端。收到单独的 `proposal-layout.zip` 时可直接选择它。若从本页下载的是整个仓库，请先解压，找到直接包含 `SKILL.md` 的内层 `proposal-layout` 文件夹。客户端接受文件夹时选择该文件夹，只接受 ZIP 时将该文件夹单独压缩后上传。
+这两款桌面工具可直接上传技能包，无需终端。收到单独的 `proposal-layout.zip` 时可直接选择它。若使用[仓库 ZIP](https://github.com/JunfYel/proposal-layout-skill/archive/refs/heads/main.zip)，请先解压，找到直接包含 `SKILL.md` 的内层 `proposal-layout` 文件夹。客户端接受文件夹时选择该文件夹，只接受 ZIP 时将该文件夹单独压缩后上传。
 
 | 工具 | 安装 | 调用 |
 | --- | --- | --- |
