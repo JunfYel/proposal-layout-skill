@@ -1,6 +1,6 @@
 # A4 横向英文技术建议书排版 · Agent Skill
 
-**通用版 v1.1.0**　默认采用 A4 横向（297 × 210 mm），适用于英文工程咨询建议书的 Word 制版、局部增补和 PDF 审校。规范以中文撰写，适用于支持 Agent Skills 的工具。客户模板及当次要求优先。
+**通用版 v1.1.1**　默认采用 A4 横向（297 × 210 mm），适用于英文工程咨询建议书的 Word 制版、局部增补和 PDF 审校。规范以中文撰写，适用于支持 Agent Skills 的工具。客户模板及当次要求优先。
 
 [阅读视觉与排版规范](proposal-layout/references/proposal-layout.md) · [查看技能内容](proposal-layout/SKILL.md)
 
@@ -76,6 +76,10 @@ gemini skills install https://github.com/JunfYel/proposal-layout-skill.git --pat
 **制作 Word**　提供源稿和适用的客户模板。
 
 > 请按客户模板排版这份英文建议书，保留原文、数据和源文件，另存可编辑的 Word 版本。导出 PDF 后逐页检查，并说明未能验证的事项。
+
+**定稿检查**　附上 Word 源稿、导出的 PDF 和可用的 SVG 源文件。
+
+> 请对照 Word 逐页检查 PDF 的字体和字距，特别留意矢量图中的字母粘连或重叠。保留可编辑源文件，必要时仅将异常的 SVG 文字转为轮廓后重新嵌入。重新导出并复核，说明修复位置和实际检查范围。
 
 ## 插画风格
 
