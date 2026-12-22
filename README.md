@@ -1,6 +1,6 @@
 # A4 横向英文技术建议书排版 · Codex Skill
 
-**通用版 v1.0.2**　默认采用 A4 横向（297 × 210 mm），适用于英文工程咨询建议书的 Word 制版、局部增补和 PDF 审校。使用中文说明，目标文档为英文。客户模板及当次要求优先。
+**通用版 v1.0.3**　默认采用 A4 横向（297 × 210 mm），适用于英文工程咨询建议书的 Word 制版、局部增补和 PDF 审校。使用中文说明，目标文档为英文。客户模板及当次要求优先。
 
 [阅读视觉与排版规范](proposal-layout/references/proposal-layout.md) · [查看技能内容](proposal-layout/SKILL.md) · [下载 ZIP](https://github.com/JunfYel/proposal-layout-skill/archive/refs/heads/main.zip)
 
@@ -36,12 +36,10 @@ $skill-installer install https://github.com/JunfYel/proposal-layout-skill/tree/m
 
 > $proposal-layout 请按客户模板排版这份英文建议书，保留原文、数据和源文件，另存可编辑的 Word 版本。导出 PDF 后逐页检查，并说明未能验证的事项。
 
-## 场景插画示例
+## 插画风格
 
-以下是可选的制图提示，可随任务一同提供。按内容决定场景数量和阅读顺序。
+插画以简洁、低饱和度的扁平矢量风格为主。用平涂色块和留白突出主体，线条轻简，阴影柔和。人物动作自然，物体保留易于辨认的关键结构。同组插画在色彩与细节上保持协调。
 
-> 用简洁的扁平矢量插画解释工作方法。以暖白留白分开场景，用深蓝和蓝绿的大色块塑造主体，浅灰蓝和浅薄荷绿弱化背景，用少量暖色标出关键动作或数据。人物用姿态和手势交代工作，器物保留准确的比例与关键结构。少用轮廓线，只在脚下或物体接地处加浅色短投影。
->
-> 若要表达“两个输入产生一个结果”，可让三组图共用视觉基线，用加号连接并列输入，用箭头指向结果。让同一条线、同一对象或同一组符号在结果中再次出现。图片下方可用对齐的深色色带承载白色短标题和一行解释，文字另排并保持可编辑。示意图不填入未经核实的数值。
+A4 横向指纸张方向。插画的构图与表达形式可根据内容、阅读顺序和可用空间自由选择。
 
 [Codex 技能说明](https://learn.chatgpt.com/docs/build-skills) · [官方安装工具](https://github.com/openai/codex/blob/main/codex-rs/skills/src/assets/samples/skill-installer/SKILL.md)
