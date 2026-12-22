@@ -4,7 +4,7 @@
 
 [阅读视觉与排版规范](proposal-layout/references/proposal-layout.md) · [查看技能内容](proposal-layout/SKILL.md) · [下载 ZIP](https://github.com/JunfYel/proposal-layout-skill/archive/refs/heads/main.zip)
 
-## 安装
+## Codex、Claude Code、Cursor 和 Gemini CLI
 
 **通用方式**　已安装 Node.js、npx 和 Git 的用户，在目标项目目录打开终端，执行下面的命令。按提示选择所用工具和安装范围。
 
@@ -35,9 +35,20 @@ gemini skills install https://github.com/JunfYel/proposal-layout-skill.git --pat
 
 **手动安装与更新**　下载并解压 ZIP，复制直接包含 `SKILL.md` 和 `references` 的内层 `proposal-layout` 文件夹。Codex、Cursor 和 Gemini CLI 可放在项目根目录下的 `.agents/skills/`，Claude Code 放在 `.claude/skills/`。其他兼容工具按各自的技能目录说明放置。个人安装可使用主目录下的对应位置。更新前保留自定义修改，避免同名副本。安装后新开会话，若未显示可重启工具。
 
+## WorkBuddy 和豆包工作
+
+这两款桌面工具可直接上传技能包，无需终端。收到单独的 `proposal-layout.zip` 时可直接选择它。若从本页下载的是整个仓库，请先解压，找到直接包含 `SKILL.md` 的内层 `proposal-layout` 文件夹。客户端接受文件夹时选择该文件夹，只接受 ZIP 时将该文件夹单独压缩后上传。
+
+| 工具 | 安装 | 调用 |
+| --- | --- | --- |
+| [WorkBuddy](https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market) | 打开「专家·技能·连接器 → 技能 → 添加技能 → 上传技能」，选择本地技能包 | 在「已安装」确认已启用，新建对话并在任务中写明使用 `proposal-layout` |
+| [豆包工作电脑版](https://docs.modelflare.dev/zh/guides/clients/doubao-work/) | 打开「插件·技能·伙伴 → 技能 → 添加 → 上传技能」。部分版本在「我的技能 → 新建」下 | 等待安全检测通过，在新任务中选择 `proposal-layout`，再输入任务 |
+
+两者都可以先用下面的验证问题确认是否读到了规范。不同版本的菜单名称可能略有不同。
+
 ## 使用示例
 
-按上表选中或调用技能后，发送以下任一任务。能否直接编辑文档、导出或逐页预览，取决于当前环境的文件权限与可用工具。
+按所用工具的方式选中或调用技能后，发送以下任一任务。能否直接编辑文档、导出或逐页预览，取决于当前环境的文件权限与可用工具。
 
 **验证安装**　无需提供文件。预期回答为四边各 15 mm，双栏默认栏距 8 mm。图题通常在下，复杂流程图可按阅读顺序上置。
 
